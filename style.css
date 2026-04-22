@@ -1,0 +1,64 @@
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10px;
+
+}
+
+.card {
+    width: 270px;
+   background: #111; 
+   color: white;
+   text-align: center;
+   padding: 25px;
+   border-radius: 20px;
+   transition: 0.4s;
+   box-shadow: 0 0 15px rgba(0,0,0,0,5);
+
+
+
+}
+
+.card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #00f2ff;
+}
+
+/* фото */
+.card img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #00f2ff;
+}
+
+.job {
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+/* кнопки */
+.btn {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+/* градиент кнопки */
+.message {
+    color:red
+
+   
+}
+
+.follow {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+
